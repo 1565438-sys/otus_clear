@@ -1,0 +1,10 @@
+- type: tcp
+  id: mariadb-port-check
+  name: "MariaDB Database Port Check"
+  enabled: true
+  # Интервал проверки (каждые 30 секунд)
+  schedule: '@every 30s'
+  # Укажите IP вашего сервера MariaDB и порт 3306
+  hosts: ["localhost:3306"] 
+  # Тайм-аут ожидания открытия порта
+  timeout: 5s
