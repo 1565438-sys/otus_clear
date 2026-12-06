@@ -1,0 +1,12 @@
+- type: http
+  id: my-website-monitor
+  name: My Website Check
+  enabled: true
+  # Список проверяемых URL
+  urls: ["https://172.30.222.4:443"]
+  # Интервал проверки (каждые 60 секунд)
+  schedule: '@every 60s'
+  # Ожидаемый код ответа
+  check.response.status: 200
+  # Тайм-аут запроса
+  timeout: 16s
